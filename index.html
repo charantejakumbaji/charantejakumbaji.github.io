@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fbfaf5" />
+    <title>Charan Teja — Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Charan Teja is a third-year BTech student and full stack developer working with Java and Python. Explore projects, education and contact details."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Charan Teja — Full Stack Developer" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body id="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap navigation">
+        <a class="logo" href="#home" aria-label="Home"
+          ><span data-field="initials">CT</span><span class="burst" aria-hidden="true"></span
+        ></a>
+        <nav aria-label="Main" id="menu">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="theme"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode"
+          >
+            <i data-icon="moon"></i>
+          </button>
+          <a class="btn outline small" href="#contact"
+            >Let’s talk <i data-icon="arrow-up-right"></i
+          ></a>
+          <button
+            id="nav-toggle"
+            class="icon-btn"
+            aria-expanded="false"
+            aria-controls="menu"
+            aria-label="Open menu"
+          >
+            <i data-icon="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-name">
+        <div class="intro">
+          <span class="status"
+            ><span></span><span data-field="availability">Open to work</span></span
+          >
+          <h1 id="hero-name">
+            Hi, I’m
+            <span class="name"
+              ><span data-field="name">Charan Teja</span
+              ><svg viewBox="0 0 333 23" aria-hidden="true" preserveAspectRatio="none">
+                <path d="M4 14Q129-7 323 8Q333 11 323 14C229 11 120 13 17 22L2 21Z" />
+                <path d="M68 12Q190 7 305 18L280 19Q187 15 68 12" /></svg
+            ></span>
+          </h1>
+          <p class="role" data-field="role">Full Stack Developer</p>
+          <p class="summary" data-field="intro">
+            I’m a third-year BTech student building web applications with Java and Python. I’m
+            looking for my first developer role or internship.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn primary">View projects <i data-icon="arrow-down"></i></a>
+            <a data-mail class="btn outline" href="mailto:charantejakumbaji@gmail.com"
+              ><i data-icon="mail"></i> Email me</a
+            >
+          </div>
+          <div id="hero-links" class="links"></div>
+        </div>
+        <div class="art">
+          <img
+            src="./desk.svg"
+            width="620"
+            height="520"
+            alt="Illustration of a developer in headphones coding beside a steaming cup of coffee"
+          />
+        </div>
+      </section>
+      <div class="ribbon" aria-hidden="true"><div class="wrap" id="ribbon-items"></div></div>
+      <section class="wrap section about" id="about" aria-labelledby="about-title">
+        <div>
+          <div class="kicker"><span></span> About me</div>
+          <h2 id="about-title">Behind the <em>code.</em></h2>
+          <p data-field="bio" class="bio"></p>
+        </div>
+        <div class="facts">
+          <article class="fact">
+            <span class="square"><i data-icon="graduation-cap"></i></span>
+            <div>
+              <div class="eyebrow">Education</div>
+              <h3 data-field="degree"></h3>
+              <p id="study"></p>
+            </div>
+          </article>
+          <article class="fact">
+            <span class="square"><i data-icon="award"></i></span>
+            <div>
+              <div class="eyebrow">Achievement</div>
+              <h3 data-field="achievement"></h3>
+            </div>
+            <strong data-field="score"></strong>
+          </article>
+        </div>
+      </section>
+      <section id="projects" class="wrap section" aria-labelledby="project-title">
+        <div class="section-top">
+          <div>
+            <div class="kicker"><span></span> Projects</div>
+            <h2 id="project-title">Selected <em>work.</em></h2>
+          </div>
+          <button class="btn outline small" id="edit-projects" hidden>
+            <i data-icon="plus"></i> Add project
+          </button>
+        </div>
+        <div id="project-grid"></div>
+      </section>
+      <section id="skills" class="wrap section" aria-labelledby="skills-title">
+        <div class="kicker"><span></span> Skills</div>
+        <h2 id="skills-title">My <em>toolkit.</em></h2>
+        <div id="toolkit"></div>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="wrap section">
+          <div class="kicker"><span></span> Contact</div>
+          <h2 id="contact-title">
+            Let’s <em>talk.</em><span class="burst" aria-hidden="true"></span>
+          </h2>
+          <div class="contact-row">
+            <a data-mail class="email" data-field="email" href="mailto:charantejakumbaji@gmail.com"
+              >charantejakumbaji@gmail.com</a
+            >
+            <button
+              id="copy"
+              aria-label="Copy email address"
+              title="Copy email address"
+              class="icon-btn"
+            >
+              <i data-icon="copy"></i>
+            </button>
+          </div>
+          <div id="socials" class="links"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>© <span id="year"></span> <span data-field="name">Charan Teja</span></span>
+      <button class="inline" id="edit" hidden><i data-icon="pencil"></i> Edit portfolio</button>
+      <a class="inline" href="#home">Back to top <i data-icon="arrow-up"></i></a>
+    </footer>
+    <dialog id="details" aria-labelledby="detail-title"></dialog>
+    <dialog id="editor" aria-labelledby="editor-title"></dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 620 520" fill="none">
+<title>Developer in headphones writing code at his desk</title>
+<defs>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M1 0V5" stroke="#171813" stroke-width="1.2"/></pattern>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.8" cy="1.8" r="1" fill="#171813"/></pattern>
+  <path id="glint" d="M0-22Q2-2 17 0 2 2 0 22-2 2-17 0-2-2 0-22Z" stroke-width="2.5" stroke-linejoin="round"/>
+  <style>
+    @media(prefers-reduced-motion:no-preference) {
+      .vapour{animation:rise 3.4s ease-in-out infinite alternate;transform-origin:85px 368px}
+      .bubble{animation:drift 5s ease-in-out infinite alternate}
+      .shine{animation:twinkle 3s ease-in-out infinite alternate;transform-origin:479px 146px}
+      @keyframes rise {to{transform:translate(4px,-7px) skewX(-8deg);opacity:.52}}
+      @keyframes drift {to{transform:translateY(-6px) rotate(1deg)}}
+      @keyframes twinkle {to{transform:scale(.76) rotate(10deg)}}
+    }
+  </style>
+</defs>
+<g stroke="#171813" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<!-- The backdrop and small pen marks -->
+<path d="M106 288C92 167 183 54 310 50c132-6 225 86 225 212 0 118-87 206-218 208-116 2-197-61-211-182" fill="#bef65d" stroke="none"/>
+<path d="M105 252a213 213 0 0 1 120-184M389 58q90 30 128 111M536 219l2 12" stroke-width="1.7"/>
+<path d="M161 397q-49-46-54-131 24 86 95 102M375 67q120 29 149 152-48-110-149-152" fill="url(#dots)" stroke="none"/>
+<g stroke-width="2.6"><path d="M53 315c7-30 24-47 48-42s11 35-5 18c-13-14 3-38 29-58" stroke-dasharray="5 8"/>
+<path d="M114 234l13-4-2 14"/>
+<path d="M416 78q21-28 50-24c31 4 21 33 7 25-16-10 12-43 43-41" stroke-dasharray="5 8"/></g>
+<g transform="translate(512 21) rotate(16 26 24)" fill="#fffef7">
+  <path d="M1 17L61 0 42 48 26 32 14 44 13 25Z"/>
+  <path d="M13 25 61 0 22 28l-8 16Z" fill="#171813"/>
+  <path d="M22 28l4 4"/>
+</g>
+<g fill="#171813">
+  <use xlink:href="#glint" transform="translate(160 72) scale(.71)"/>
+  <use xlink:href="#glint" transform="translate(48 211) scale(.58)"/>
+  <use xlink:href="#glint" transform="translate(551 261) scale(.72)"/>
+  <use xlink:href="#glint" transform="translate(125 335) scale(.48)"/>
+  <circle cx="458" cy="183" r="2.2"/><circle cx="566" cy="136" r="2.1"/><circle cx="78" cy="250" r="2"/>
+</g>
+<g class="shine" fill="#fffef7"><use xlink:href="#glint" transform="translate(479 146) scale(1.32)"/><use xlink:href="#glint" transform="translate(508 120) scale(.6)"/></g>
+<path d="M407 191l18-8m-13 21 23 1m-24 12 13 7M195 101l-18-11m9 28-21-3" stroke-width="4.5"/>
+<!-- Code bubble -->
+<g class="bubble"><g transform="translate(42 127) rotate(-12)">
+  <path d="M13 4Q0 4 0 21v39q0 17 15 17h62l16 17 1-17q18 0 18-16V19Q112 4 96 4Z" fill="#171813" transform="translate(1 4)"/>
+  <path d="M13 4Q0 4 0 21v39q0 17 15 17h62l16 17 1-17q18 0 18-16V19Q112 4 96 4Z" fill="#fffef7"/>
+  <path d="M35 27 20 40l15 13m29-34L48 60m29-33 15 13-15 13" stroke-width="5.5"/>
+</g></g>
+<!-- Chair, hood, shoulders -->
+<path d="M132 458c-3-23-9-91 4-119q7-15 28-15h104l34 135Z" fill="#191a16"/>
+<path d="M140 445q-10-104 19-112" stroke="#fffef7" stroke-width="1.6"/>
+<path d="M189 302q-24-11-11-35 10-18 54-29l58-6 62 43q28 10 30 43c36 16 49 43 63 102l-4 41H144l1-57q4-68 44-102Z" fill="#fffef7"/>
+<path d="M337 283q28 4 45 35l-23-7-16 24-66-47Z" fill="#171813"/>
+<path d="M224 227q10 55-20 58 46 22 87 61l44-38-38-14 8-48Z" fill="#fffef7"/>
+<path d="M228 236q14 48 46 71l20 14 35-11-27-20 4-29Z" fill="#171813"/>
+<path d="M196 278q54 15 97 65 26-37 59-43l-15 59-40 39-41-67q-24-15-54-21" fill="#fffef7"/>
+<path d="M181 278q8-22 37-26l-6 20 27 12q-30-9-58-6Z" fill="url(#hatch)" stroke="none"/>
+<path d="M173 306q27-20 97 20m-64-36q46 14 65 37m58-11-31 32m-36 6 3 36" stroke-width="2.1"/>
+<path d="M192 304q43 10 73 29-38-14-66-11Z" fill="#171813"/>
+<path d="M167 422q5-38 36-66m-14 41q5-12 16-20m14 22-5-27m22 67q-10-30-3-68m16 6 13 34m-89-60 13-11" stroke-width="2.5"/>
+<path d="M209 362l-10 27 17 16-27-6Zm19-3q-7 30-1 49l14-1Z" fill="#171813" stroke-width="1"/>
+<g stroke-width="2.5">
+  <ellipse cx="247" cy="335" rx="5" ry="4" fill="#171813"/>
+  <path d="M244 336q-8 24-1 55l4 2 2-4q-6-22 1-53Z" fill="#fffef7"/>
+  <path d="M244 384h4m75-51-11 33"/>
+</g>
+<!-- Far ear and face -->
+<g transform="rotate(7 293 202)">
+<rect x="338" y="159" width="44" height="78" rx="20" fill="#171813"/>
+<path d="M372 175q11 18 2 45" stroke="#fffef7" stroke-width="2.4"/>
+<path d="M220 204Q195 118 269 96q55-16 85 22c15 19 14 43 11 67q9 16-1 29c-1 35-21 69-51 71q-42 4-76-35Z" fill="#fffef7" stroke-width="4.2"/>
+<path d="M241 247q52 48 95 22-22 25-53 14Z" stroke="none" fill="url(#hatch)"/>
+<!-- hair silhouette -->
+<path d="M226 246q-23 7-41-17l10 1q-29-11-25-44 4 14 13 12c-19-13-28-47-8-67q-6 20 7 22-19-39 15-59l22-8q-15-4-24 1 19-24 51-20 13-25 40-24l-14 11q16-1 32-9 28-11 49 14 15-8 29 1 10 6 9 20l-10-7q14 29-6 42l15-4q-4 27-32 29l-9-18q-6 17-37 21 12-10 11-21-24 30-52 31l6-12-20 12-5 41-20 13Z" fill="#171813"/>
+<path d="M183 130q-12-38 35-43m110-33q25-18 45-9m-115 11q-12-12-27-9m141 76q22-10 23-29" stroke-width="3"/>
+<g stroke="#fffef7" stroke-width="2.3">
+  <path d="M190 123q4-17 22-22m-20 33 3-6m82-52q20-19 36-19m9 0 6 1m-47 75q20-4 29-18m-18 3q7-5 9-11m42-31q18 21 1 34m26-24q2 7-2 13m-173 57q-6 13-2 21"/>
+</g>
+<!-- expression -->
+<path d="M280 169q10-9 24-6m36-7q11-4 20 1" stroke-width="5.2"/>
+<path d="M325 190q0 12 12 23 0 5-12 7m-21 13q15 10 29-1m-21 11q5 3 10 1" stroke-width="3.1"/>
+<path d="M279 221l-4 7m10-7-3 6m10-5-3 6m66-12-3 5m8-4-2 4" stroke-width="1.8"/>
+<g fill="#171813" stroke="none">
+  <ellipse cx="301" cy="194" rx="4.5" ry="8"/><ellipse cx="353" cy="187" rx="4" ry="7.4"/>
+</g>
+<g stroke-width="4.5">
+  <path d="M266 193c0-13 10-18 28-18 16-1 25 1 26 15s-7 24-23 26q-28 3-31-23ZM334 185q0-15 19-16c14-2 22 0 23 12s-4 23-18 25q-21 3-24-21ZM320 187q7-7 14-2m-68 3-21-6"/>
+</g>
+<path d="M276 191l7-8m-6 16 12-15m55-1 5-6" stroke-width="1.5"/>
+<!-- Headphone arch, pads and shell -->
+<path d="M204 194C164 50 300 16 342 80c-62-54-148 12-121 104Z" fill="#fffef7" stroke-width="4.2"/>
+<path d="M211 158q-6-58 42-88" stroke-width="4"/>
+<path d="M201 137l14-3 3 21-15 3Z" fill="#bef65d"/>
+<rect x="199" y="151" width="59" height="95" rx="26" fill="#171813" transform="rotate(-9 225 200)"/>
+<path d="M229 160q17-4 21 19l6 36q2 16-13 22" stroke="#fffef7" stroke-width="2.3"/>
+<rect x="187" y="162" width="48" height="74" rx="23" transform="rotate(-9 210 200)" fill="#bef65d" stroke-width="4"/>
+<path d="M192 200q-5-27 13-30m-9 43 2 4" stroke-width="2.2"/>
+<path d="M207 184l-5 19 10-3-1 15 11-24-10 4 2-13Z" fill="#171813" stroke-width="1.6"/>
+</g>
+<!-- sleeve and typing hand -->
+<path d="M145 403q4 61 33 61h84q12-30-6-60-43-13-65-2" fill="#fffef7"/>
+<path d="M142 419q14 34 40 32l69-3-1 16h-75q-24-1-33-45Z" fill="#171813"/>
+<path d="M216 400q15 12 9 48m-16-40 7 13m-37 7 20 4m-22 3 10 2m-25-28 10-21" stroke-width="2.2"/>
+<path d="M235 400q-2-6 5-6l16 4q6 3 6 14l2 32q-1 12-9 14l-16-1q5-32-4-57" fill="#fffef7"/>
+<path d="M242 401q6 21 4 46m3-43q6 24 4 40" stroke-width="1.7"/>
+<path d="M259 412l20-8q20-5 33 4l21 12 16 27-85 2Z" fill="#fffef7"/>
+<path d="M292 418q20 2 28 18m-39-7q12 1 22 13m-34-4 13 7" stroke-width="2.7"/>
+<!-- Work surface -->
+<path d="M21 465H599" stroke-width="4.5"/><path d="M52 476h47m13 0h131m160 0h141m13 0h12M207 492h128" stroke-width="2.6"/>
+<!-- Coffee -->
+<g class="vapour" stroke-width="3"><path d="M81 364c-13-19 17-21 4-40m12 39c-8-9 9-14 5-23"/></g>
+<path d="M68 401q-35-14-30 14 2 24 38 23l-2-11q-25 0-24-15 1-10 20-1" fill="#fffef7" stroke-width="4"/>
+<path d="M58 384q-2-7 7-8h57q6 0 5 8l-6 65q-1 14-18 15H81q-16 0-17-17Z" fill="#fffef7" stroke-width="4"/>
+<path d="M59 385q41 4 68-1M74 397l3 49" stroke-width="2.1"/>
+<path d="M64 430q4 27 55 18-4 20-42 15Z" fill="url(#hatch)" stroke="none"/>
+<path d="M88 411v5m17-6v5m-21 9q11 19 26-1" stroke-width="3.6"/>
+<!-- Plant -->
+<path d="M539 393q-20-54-31-72 30 11 35 54-8-64 11-84 12 48-1 86 16-56 45-51-13 45-42 66Z" fill="#171813"/>
+<path d="M546 396q-43-25-42-53 31 9 42 53Zm6 1q18-42 45-42-9 30-45 42Z" fill="#bef65d"/>
+<path d="M551 355l3-43m7 72 20-19m-44 17-23-26m52 8 20-27" stroke-width="2" stroke="#fffef7"/>
+<path d="M518 401h62l-9 54q0 10-12 10h-25q-10 0-10-12Z" fill="#fffef7"/>
+<path d="M519 405h61l-2 8-54 13Z" fill="#171813"/>
+<rect x="514" y="389" width="71" height="17" rx="4" fill="#fffef7"/>
+<path d="M533 432l-1 7m8-7-2 14m9-13-1 13m8-12-1 7" stroke-width="1.9"/>
+<!-- Laptop -->
+<path d="M235 447h252l-3 11q-1 7-12 7H247q-12-2-12-18Z" fill="#fffef7" stroke-width="4"/>
+<path d="M295 449h166l-3 13H286Z" fill="#171813"/>
+<path d="M250 455h24" stroke-width="3"/>
+<path d="M298 445l36-139q2-10 14-10h177q13 0 9 13l-38 141q-2 8-12 8H309q-14 0-11-13Z" fill="#fffef7" stroke-width="4"/>
+<path d="M304 448l36-137q2-9 11-9h177q6 0 5 5l-38 143q-1 7-10 7H309q-8 0-5-9Z" fill="#20211e" stroke-width="3"/>
+<path d="M316 443l34-128h33m9 0h7m108 4h11l-7 27" stroke="#fffef7" stroke-width="1.8"/>
+<g transform="translate(419 378) skewX(-13) rotate(-7)">
+<path d="M-29-6q-3-24 23-26Q26-36 31-7q6 33-26 38Q-26 35-29-6Z" fill="#bef65d" stroke="#fffef7" stroke-width="3"/>
+<path d="M-9-9-20 0l11 9M6-15-4 15m17-24L23 0 12 9" stroke-width="4.1"/>
+</g>
+</g></svg>

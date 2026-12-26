@@ -1,0 +1,24 @@
+{
+  "name": "charan-teja-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource/dm-serif-display": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "lucide": "^1.96.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Charan Teja",
+  "role": "Full Stack Developer",
+  "intro": "I’m a third-year BTech student building web applications with Java and Python. I’m looking for my first developer role or internship.",
+  "bio": "I like working on both sides of a web app. I’ll start with what someone needs to do on a page, then work out how the code behind it should handle their request.\n\nI’m in my third year of BTech, and I learn best by building projects. My Internet of Things coursework also got me interested in how software connects with the physical world.",
+  "email": "charantejakumbaji@gmail.com",
+  "availability": "Open to work",
+  "degree": "Bachelor of Technology",
+  "year": "Third year",
+  "institution": "",
+  "achievement": "NPTEL · Internet of Things",
+  "score": "99%",
+  "skills": ["Java", "Python", "Full Stack Development", "Internet of Things"],
+  "github": "",
+  "linkedin": "",
+  "resume": "",
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Personal portfolio",
+      "description": "This site brings my projects, coursework and contact details together. I can update the content from the page, reorder projects and preview changes before publishing.\n\nThe editor saves the portfolio as a single file that travels with the site. Visitors can switch themes, browse projects with a keyboard and use the site with reduced motion.",
+      "category": "Web development",
+      "tags": "JavaScript, CSS, Vite",
+      "url": "",
+      "github": "",
+      "image": "portfolio.png"
+    }
+  ]
+}

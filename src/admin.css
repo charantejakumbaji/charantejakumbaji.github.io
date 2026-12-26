@@ -1,0 +1,79 @@
+.admin {
+  max-width: 715px;
+  padding-block: clamp(36px, 7vw, 96px);
+}
+.admin h1 {
+  margin-block: 16px 36px;
+  font-size: clamp(40px, 6.4vw, 72px);
+}
+.admin h1 em {
+  position: relative;
+  z-index: 0;
+}
+.admin h1 em:after {
+  content: '';
+  position: absolute;
+  inset: 71% -5% 7% 1%;
+  transform: rotate(-4deg);
+  background: var(--marker);
+  z-index: -1;
+}
+.admin-card {
+  padding: clamp(20px, 4vw, 40px);
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 24px;
+}
+.admin-card h2 {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 32px);
+  letter-spacing: -0.045em;
+}
+.admin-card p {
+  color: var(--muted);
+  line-height: 1.65;
+  margin-top: 14px;
+}
+.admin-card label {
+  display: block;
+  font-weight: 650;
+  margin: 24px 0 8px;
+}
+.admin-card input {
+  padding: 13px 16px;
+  width: 100%;
+  border: 1px solid #abae9e;
+  border-radius: 10px;
+  font-size: 16px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.admin-card .note {
+  font-size: 14px;
+  margin-top: 8px;
+}
+.admin-card .actions {
+  gap: 16px;
+}
+.admin-card .btn {
+  font-size: 16px;
+  min-height: 48px;
+  padding: 12px 19px;
+}
+.admin-card .account {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.admin-card .status {
+  margin: 0;
+}
+#problem {
+  color: #ad321c;
+}
+#problem:empty {
+  display: none;
+}

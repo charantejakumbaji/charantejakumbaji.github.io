@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.local
+.portfolio-test-*/
+*.zip
+.env*
+public/content.json.tmp
